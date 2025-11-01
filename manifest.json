@@ -1,0 +1,15 @@
+{
+  "display_name": "Solo Leveling System Interface",
+  "loading_order": 10,
+  "requires": [],
+  "optional": [],
+  "dependencies": [],
+  "js": "index.js",
+  "css": "src/styles/combined.css",
+  "author": "Solo Leveling Extension Team",
+  "version": "1.0.0",
+  "homePage": "https://github.com/dioneaboveall/solo-leveling-interface",
+  "auto_update": true,
+  "minimum_client_version": "1.12.0",
+  "description": "An immersive Solo Leveling-inspired RPG system interface with AI-powered automatic stat tracking, quest management, and inventory system."
+}
